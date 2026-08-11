@@ -1,77 +1,72 @@
-GATE WATCH — for your CP Plus cameras (simple plan)
-=====================================================
+GATE WATCH — your situation (updated)
+======================================
 
-WHAT YOU WANT
--------------
-- CP Plus wired cameras on building WiFi
-- You already watch them in the CP Plus phone app
-- From anywhere (office / travel / home) you want:
-  1) an ALERT (gate open too long, people movement)
-  2) a WEB DASHBOARD (live status + IN/OUT counts M/F/K)
+You said:
+1) No always-on PC at the building
+2) No Telegram
+3) No camera IP / username / password
 
-
-IMPORTANT TRUTH (simple)
-------------------------
-The CP Plus phone app is closed. Our smart dashboard cannot “borrow”
-the video from inside that app.
-
-So we use a tiny helper:
-
-  [Building WiFi]
-  CP Plus camera  --->  always-on PC (Gate Watch brain)
-                              |
-                              +---> Web dashboard link (open on phone Chrome)
-                              +---> Telegram alerts on your phone
-
-You can KEEP using the CP Plus app for normal video.
-Gate Watch is only for smart counts + alerts.
+That means the “full smart dashboard” is blocked for now.
+Here is the honest, cheap path forward.
 
 
-COST ~ ZERO
------------
-- Use an old PC / laptop already at the building (same WiFi as cameras)
-- Free Telegram alerts
-- Free Cloudflare Tunnel link so you open the dashboard from anywhere
-- No paid cloud camera service required for this plan
-
-
-WHAT YOU OPEN FROM A REMOTE PLACE
----------------------------------
-- Telegram message: “Gate OPEN 45 sec” / “3 people IN…”
-- Chrome/Edge on phone: dashboard website (counts + gate status)
-- (Optional) CP Plus app: full camera video, as you do today
-
-
-NO ADMIN ON YOUR PERSONAL PHONE
--------------------------------
-On your phone you only:
-- open a website
-- use Telegram
-No special app install needed for the dashboard.
-
-
-SETUP STEPS (BIG PICTURE)
+WHAT IS BLOCKED RIGHT NOW
 -------------------------
-1) At the building: put Gate Watch on one always-on PC (same WiFi as cameras)
-2) In config, put your CP Plus camera link (RTSP) — see CP-PLUS.txt
-3) Create a free Telegram bot for alerts — see ALERTS.txt
-4) Turn on a free public link (Cloudflare Tunnel) — see REMOTE-ACCESS.txt
-5) From anywhere: open the dashboard link + get Telegram alerts
+To count people (M/F/K) and show a live web dashboard from far away,
+Gate Watch must READ the camera video.
+
+Right now we cannot read it because:
+- we don’t have camera login details
+- there is no small computer at the building to watch the camera 24/7
+
+The CP Plus phone app can show you video, but it will not share that
+video with our dashboard.
 
 
-FILES IN THIS FOLDER
---------------------
-HOW-TO.txt           = this plan
-CP-PLUS.txt          = how to plug your CP Plus camera
-ALERTS.txt           = Telegram alerts (free)
-REMOTE-ACCESS.txt    = open dashboard from anywhere
-remote/              = the “brain” program (runs at the building)
-index.html           = older local webcam test (optional)
+WHAT YOU CAN DO THIS WEEK (cost ~ 0)
+------------------------------------
+Use tools you ALREADY have:
+
+A) In the CP Plus app, turn on:
+   - Motion alert / human detection / intrusion (names vary)
+   - Push notification on your phone
+   - Email alert if the app/NVR supports it
+
+B) Aim that alert at the GATE camera only (so you are not spammed)
+
+This gives you REMOTE ALERTS now.
+It will NOT give accurate M/F/K counts yet.
 
 
-NEXT MESSAGE TO ME
-------------------
-Reply with whatever you know (even partial):
-- Do you have an old PC that can stay ON at the building? (Yes/No)
-- Camera roughly which model, or only “CP Plus”?
-- Do you use Telegram? (Yes/No)  If no, we can use email alerts instead.
+TO UNLOCK THE FULL DASHBOARD LATER
+----------------------------------
+You need TWO things (both required):
+
+UNLOCK 1 — Camera / NVR login
+  See: GET-CAMERA-LOGIN.txt
+  (you can often find or reset this without the installer)
+
+UNLOCK 2 — One always-on “brain” at the building
+  See: NO-PC-OPTIONS.txt
+  (does not have to be a big PC; cheapest options listed)
+
+Alerts will go to EMAIL (not Telegram). See ALERTS.txt
+
+
+RECOMMENDED ORDER
+-----------------
+1) Today: turn on CP Plus app alerts for the gate camera
+2) This week: find/reset camera or NVR password (GET-CAMERA-LOGIN.txt)
+3) Then: pick the cheapest always-on device (NO-PC-OPTIONS.txt)
+4) Then: we connect Gate Watch + email alerts + remote dashboard link
+
+
+FILES
+-----
+HOW-TO.txt            = this page
+GET-CAMERA-LOGIN.txt  = how to get camera access without installer
+NO-PC-OPTIONS.txt     = what to use instead of a building PC
+ALERTS.txt            = email alerts (free)
+CP-PLUS.txt           = camera link format (after you have login)
+REMOTE-ACCESS.txt     = open dashboard from anywhere
+remote/               = the brain software (ready when unlocks are done)

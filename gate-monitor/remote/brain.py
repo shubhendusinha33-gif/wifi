@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Gate Watch brain — runs on a PC at the building.
+"""Gate Watch brain — runs on a device at the building.
 
 Reads CP Plus RTSP (or demo mode), tracks gate open/closed + people IN/OUT,
-serves a remote web dashboard, and can send Telegram alerts.
+serves a remote web dashboard, and can send email (or Telegram) alerts.
 """
 
 from __future__ import annotations
@@ -10,10 +10,12 @@ from __future__ import annotations
 import json
 import math
 import secrets
+import smtplib
 import threading
 import time
 from collections import deque
 from datetime import datetime
+from email.message import EmailMessage
 from pathlib import Path
 
 import cv2
@@ -79,9 +81,45 @@ STATE = WatchState()
 BG = cv2.createBackgroundSubtractorMOG2(history=200, varThreshold=32, detectShadows=True)
 
 
-def telegram_send(text: str) -> None:
+def send_alert(text: str) -> None:
+    """Send alert by email (preferred) and optional Telegram."""
     if not CFG.get("alerts_enabled"):
         return
+    _send_email(text)
+    _send_telegram(text)
+
+
+def _send_email(text: str) -> None:
+    to_addr = (CFG.get("alert_email_to") or "").strip()
+    host = (CFG.get("smtp_host") or "").strip()
+    user = (CFG.get("smtp_user") or "").strip()
+    password = (CFG.get("smtp_password") or "").strip()
+    from_addr = (CFG.get("smtp_from") or user or "").strip()
+    port = int(CFG.get("smtp_port") or 587)
+    if not (to_addr and host and from_addr):
+        return
+    msg = EmailMessage()
+    msg["Subject"] = "Gate Watch alert"
+    msg["From"] = from_addr
+    msg["To"] = to_addr
+    msg.set_content(text)
+    try:
+        if port == 465:
+            with smtplib.SMTP_SSL(host, port, timeout=12) as smtp:
+                if user and password:
+                    smtp.login(user, password)
+                smtp.send_message(msg)
+        else:
+            with smtplib.SMTP(host, port, timeout=12) as smtp:
+                smtp.starttls()
+                if user and password:
+                    smtp.login(user, password)
+                smtp.send_message(msg)
+    except Exception as exc:  # noqa: BLE001
+        print("email alert error:", exc)
+
+
+def _send_telegram(text: str) -> None:
     token = (CFG.get("telegram_bot_token") or "").strip()
     chat = (CFG.get("telegram_chat_id") or "").strip()
     if not token or not chat:

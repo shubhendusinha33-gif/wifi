@@ -1,34 +1,40 @@
-FREE ALERTS ON YOUR PHONE (Telegram)
-====================================
+EMAIL ALERTS (no Telegram)
+==========================
 
-You will get messages like:
-  Gate OPEN for 40 seconds
-  Person counted IN (M)
-  Daily summary
-
-
-CREATE A TELEGRAM BOT (about 2 minutes)
----------------------------------------
-1) On your phone, install Telegram if you don’t have it (this is the one
-   messaging app we need for free alerts; dashboard itself needs no app)
-2) Open Telegram and search: @BotFather
-3) Send: /newbot
-4) Follow questions. BotFather gives you a TOKEN
-   (looks like 123456:ABC-DEF...)
-5) Open your new bot and press Start
-6) Search Telegram for @userinfobot and get your chat id number
-   (or message your bot then we can help find chat id)
+You will get normal emails like:
+  Gate Watch: Gate looks OPEN
+  Gate Watch: ALERT gate open ~40 seconds
+  Gate Watch: Person M went IN
 
 
-PUT INTO GATE WATCH
--------------------
-In remote/config.json:
+EASIEST FREE SETUP (Gmail example)
+----------------------------------
+1) Use a Gmail address you can read on your phone
+2) Turn on 2-Step Verification for that Google account
+3) Create an “App password” (Google Account → Security → App passwords)
+4) Put these into remote/config.json:
 
-  "telegram_bot_token": "PASTE_TOKEN"
-  "telegram_chat_id": "PASTE_CHAT_ID"
-  "alerts_enabled": true
+  "alerts_enabled": true,
+  "alert_email_to": "you@gmail.com",
+  "smtp_host": "smtp.gmail.com",
+  "smtp_port": 587,
+  "smtp_user": "you@gmail.com",
+  "smtp_password": "PASTE_APP_PASSWORD_HERE",
+  "smtp_from": "you@gmail.com"
 
 
-NO TELEGRAM?
-------------
-Say so — we can switch alerts to email next.
+OTHER EMAIL PROVIDERS
+---------------------
+Same idea: host / port / username / password from your email provider.
+Common ports: 587 (TLS) or 465 (SSL).
+
+
+NO EXTRA PHONE APP REQUIRED
+---------------------------
+Your phone’s built-in Mail / Gmail app is enough.
+
+
+NOTE
+----
+Email alerts only work after the Gate Watch brain is running
+and can see the camera (see HOW-TO.txt unlocks).
