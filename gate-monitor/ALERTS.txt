@@ -1,0 +1,34 @@
+FREE ALERTS ON YOUR PHONE (Telegram)
+====================================
+
+You will get messages like:
+  Gate OPEN for 40 seconds
+  Person counted IN (M)
+  Daily summary
+
+
+CREATE A TELEGRAM BOT (about 2 minutes)
+---------------------------------------
+1) On your phone, install Telegram if you don’t have it (this is the one
+   messaging app we need for free alerts; dashboard itself needs no app)
+2) Open Telegram and search: @BotFather
+3) Send: /newbot
+4) Follow questions. BotFather gives you a TOKEN
+   (looks like 123456:ABC-DEF...)
+5) Open your new bot and press Start
+6) Search Telegram for @userinfobot and get your chat id number
+   (or message your bot then we can help find chat id)
+
+
+PUT INTO GATE WATCH
+-------------------
+In remote/config.json:
+
+  "telegram_bot_token": "PASTE_TOKEN"
+  "telegram_chat_id": "PASTE_CHAT_ID"
+  "alerts_enabled": true
+
+
+NO TELEGRAM?
+------------
+Say so — we can switch alerts to email next.

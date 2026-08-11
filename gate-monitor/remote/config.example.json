@@ -1,0 +1,15 @@
+{
+  "dashboard_password": "change-me",
+  "camera_url": "",
+  "demo_mode": true,
+  "open_alert_seconds": 30,
+  "alerts_enabled": false,
+  "telegram_bot_token": "",
+  "telegram_chat_id": "",
+  "left_means": "in",
+  "gate_box": [0.35, 0.2, 0.65, 0.85],
+  "line_x": 0.5,
+  "poll_ms": 400,
+  "host": "0.0.0.0",
+  "port": 8787
+}
