@@ -1,109 +1,74 @@
-YOUR APP: gCMOB (CP PLUS)
-=========================
+YOUR APP: gCMOB (CP PLUS) — device “Tulip”
+==========================================
 
 Good — gCMOB is the official CP PLUS phone app.
-You already use it to watch cameras from far away. Keep using it.
+Keep using it for live video.
 
 
-STEP 1 — TURN ON ALERTS IN gCMOB (do this today)
------------------------------------------------
-Goal: phone buzzes when something moves at the gate.
+YOUR SCREEN (Tulip alarm page)
+------------------------------
+Alarm push for Tulip is already ON. Good.
 
-1) Open gCMOB
-2) Find Alarm / Alarm Manager / Message (wording varies by version)
-3) Find your recorder or gate camera in the device list
-4) Turn ON alarm subscription / push for that device
-5) Choose the GATE channel/camera only (not every camera)
-6) On your phone: allow notifications for gCMOB
-   (Phone Settings → Apps → gCMOB → Notifications → Allow)
-
-If your alarm list shows these names:
-
-  PIR      → TURN ON for the gate camera
-             (best for people near the camera; heat/motion sensor)
-
-  IPC Ext  → turn ON only if a wired gate/door sensor is connected
-             to the camera. If you are not sure, leave OFF for now.
-
-  IPC Off  → optional ON
-             (only tells you the camera went offline — not gate open)
-
-7) Test: walk in front of the gate camera. You should get a PIR push.
+Right now only “Scene Changing” is checked.
+Change it like this, then tap SAVE:
 
 
-If you get NO alerts:
-- Device must be online in gCMOB (you can see live video)
-- Alarm subscription switch must be ON for that device
-- Phone notifications for gCMOB must be allowed
-- PIR must be supported/enabled on that camera
-- Some cameras need PIR enabled inside camera/NVR settings too
+TURN ON
+  1) Motion Detection          ← do this first
+  2) Open IMD (arrow)          ← enable for the GATE channel if shown
+                                 (smarter motion, fewer false alerts)
+  3) Later (optional better):
+       Intrusion Alarm OR Tripwire Alarm
+       (best once Motion works; can watch only the gate area)
 
 
-STEP 2 — LOOK FOR DEVICE DETAILS (helps later)
-----------------------------------------------
-In gCMOB → Device Manager / device list → tap your device → edit/details.
-
-Write down anything you see:
-- Device name
-- SN / serial (long code)
-- If it shows IP + port (only if added as IP/domain, not only cloud)
-- Username (often admin) — password may be hidden
-
-You do NOT need to send me the password in chat.
-Just tell me: “I see SN” or “I see IP” or “I only see cloud/InstaOn”.
+TURN OFF
+  - Scene Changing             ← turn this OFF now
+                                 (light/shadow changes = many false alerts)
+  - Video Tampering
+  - Temperature Not within Thresholds
 
 
-STEP 3 — HOW THIS FITS YOUR GOAL
---------------------------------
-NOW (with gCMOB only):
-  Remote video = yes (you already have)
-  Remote alerts = yes, if Step 1 works
-  M/F/K web dashboard = not yet
-
-LATER (full Gate Watch dashboard + email counts):
-  Still need camera/NVR login + one always-on device at building
-  See HOW-TO.txt / GET-CAMERA-LOGIN.txt / NO-PC-OPTIONS.txt
+OPTIONAL
+  - Other Alarms → PIR / IPC Ext / IPC Off
+      If a cam says “not supported”, skip that cam/type
+  - Face Detection → leave OFF for now
+  - Disk Alarm → storage warnings only
 
 
-IF YOU SEE “NOT SUPPORTED” ON A CAMERA
---------------------------------------
-Example: Cam 1 → “not supported”
-
-Meaning: that camera/channel cannot send PIR / IPC Ext / IPC Off
-push through gCMOB.
-
-Try this order:
-
-1) Open alarm settings again and check OTHER cameras/channels.
-   Maybe the gate is Cam 2 / Cam 3, not Cam 1.
-
-2) If ONLY the gate camera says not supported:
-   gCMOB push alerts will not work for that camera.
-   Then use Plan B below.
-
-3) If ALL cameras say not supported:
-   your recorder/cloud mode may not support alarm push.
-   Then use Plan B.
+Period Settings 00:00-23:59 = all day (OK)
 
 
-PLAN B — STILL ~LOW COST (when gCMOB push is blocked)
------------------------------------------------------
-A) At the building, check the NVR/recorder TV/monitor menus for:
-   - Motion Detect / PIR / Event
-   - Send Email
-   (This can email you even when gCMOB push is unsupported.)
-
-B) Or unlock Gate Watch later:
-   - get camera/NVR login (GET-CAMERA-LOGIN.txt)
-   - one always-on mini device (NO-PC-OPTIONS.txt)
-   - then email alerts + web dashboard
+TEST
+----
+1) Tap Save
+2) Allow phone notifications for gCMOB
+3) Walk in front of the gate camera
+4) Check if phone gets a push
 
 
-TELL ME AFTER STEP 1
---------------------
-Reply with one line:
-- “PIR alerts work”
-- “PIR alerts not working”
-- “Cam X not supported” (say which cam is the gate)
-- “I turned on PIR, waiting to test”
-- or tell me any other alarm names you also see
+IF NO ALERT AFTER MOTION ON
+---------------------------
+Open Motion Detection / IMD submenu and make sure the
+GATE channel is selected (not only another camera).
+
+
+IF “NOT SUPPORTED” ON A CAMERA
+------------------------------
+That type (often PIR under Other Alarms) cannot push for that cam.
+Use Motion Detection / IMD / Intrusion instead (your Tulip screen has these).
+
+
+PLAN B (if push still fails)
+----------------------------
+A) At building NVR/TV: Motion Detect + Send Email
+B) Later full dashboard: camera login + always-on mini device
+   (GET-CAMERA-LOGIN.txt / NO-PC-OPTIONS.txt)
+
+
+REPLY WITH ONE LINE
+-------------------
+- “Motion on, Save done”
+- “Motion alerts work”
+- “Motion alerts not working”
+- “Gate is Cam __”
