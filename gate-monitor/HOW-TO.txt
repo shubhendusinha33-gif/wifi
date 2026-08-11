@@ -6,6 +6,8 @@ You said:
 2) No Telegram
 3) No camera IP / username / password
 
+Your phone app is: gCMOB (CP PLUS) — see GCMOB.txt
+
 That means the “full smart dashboard” is blocked for now.
 Here is the honest, cheap path forward.
 

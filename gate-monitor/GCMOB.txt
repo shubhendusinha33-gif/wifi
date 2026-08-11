@@ -1,0 +1,62 @@
+YOUR APP: gCMOB (CP PLUS)
+=========================
+
+Good — gCMOB is the official CP PLUS phone app.
+You already use it to watch cameras from far away. Keep using it.
+
+
+STEP 1 — TURN ON ALERTS IN gCMOB (do this today)
+-----------------------------------------------
+Goal: phone buzzes when something moves at the gate.
+
+1) Open gCMOB
+2) Find Alarm / Alarm Manager / Message (wording varies by version)
+3) Find your recorder or gate camera in the device list
+4) Turn ON alarm subscription / push for that device
+5) Choose the GATE channel/camera only (not every camera)
+6) Prefer types like: Motion / Human / Intrusion (if shown)
+7) On your phone: allow notifications for gCMOB
+   (Phone Settings → Apps → gCMOB → Notifications → Allow)
+
+Test: walk in front of the gate camera. You should get a push.
+
+
+If you get NO alerts:
+- Device must be online in gCMOB (you can see live video)
+- Alarm subscription switch must be ON for that device
+- Phone notifications for gCMOB must be allowed
+- Some old recorders do not support push — then we use email from NVR later
+
+
+STEP 2 — LOOK FOR DEVICE DETAILS (helps later)
+----------------------------------------------
+In gCMOB → Device Manager / device list → tap your device → edit/details.
+
+Write down anything you see:
+- Device name
+- SN / serial (long code)
+- If it shows IP + port (only if added as IP/domain, not only cloud)
+- Username (often admin) — password may be hidden
+
+You do NOT need to send me the password in chat.
+Just tell me: “I see SN” or “I see IP” or “I only see cloud/InstaOn”.
+
+
+STEP 3 — HOW THIS FITS YOUR GOAL
+--------------------------------
+NOW (with gCMOB only):
+  Remote video = yes (you already have)
+  Remote alerts = yes, if Step 1 works
+  M/F/K web dashboard = not yet
+
+LATER (full Gate Watch dashboard + email counts):
+  Still need camera/NVR login + one always-on device at building
+  See HOW-TO.txt / GET-CAMERA-LOGIN.txt / NO-PC-OPTIONS.txt
+
+
+TELL ME AFTER STEP 1
+--------------------
+Reply with one line:
+- “gCMOB alerts work”
+- “gCMOB alerts not working”
+- or “I cannot find Alarm settings” (say what menus you see)
