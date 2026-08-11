@@ -14,12 +14,15 @@ Change it like this, then tap SAVE:
 
 
 TURN ON
-  1) Motion Detection          ← do this first
-  2) Open IMD (arrow)          ← enable for the GATE channel if shown
-                                 (smarter motion, fewer false alerts)
+  1) Motion Detection          ← optional; IMD is better if available
+  2) Open IMD (arrow)          ← use this for the GATE channel
+       Inside IMD you may see:
+         Human / Vehicle  ← TURN ON “Human” for people at the gate
+         Vehicle          ← ON only if you also want car/bike alerts
+         Motion           ← leave OFF if Human works (more false alerts)
   3) Later (optional better):
        Intrusion Alarm OR Tripwire Alarm
-       (best once Motion works; can watch only the gate area)
+       (best once IMD Human works; can watch only the gate area)
 
 
 TURN OFF
