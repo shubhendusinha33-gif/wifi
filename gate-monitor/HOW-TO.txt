@@ -1,0 +1,58 @@
+GATE WATCH — simple how to use (no tech talk)
+
+WHAT THIS IS
+------------
+A free test on your PC that:
+- watches a camera live
+- says if the GATE looks OPEN or CLOSED
+- counts people IN and OUT (M = man, F = woman, K = kid)
+- alerts you if the gate stays open too long
+
+NO app store install. NO admin password.
+
+
+QUESTION YOU ASKED ABOUT (“didn’t understand”)
+----------------------------------------------
+I asked: when you watch your building cameras today, do you open them in a
+WEBSITE (Chrome/Edge address bar), or in a SPECIAL PROGRAM with its own icon?
+
+Why it matters:
+- Website → easier to connect Gate Watch later to the real gate camera
+- Special program only → we still test now with your PC/laptop camera,
+  and connect the building camera in a later step
+
+You do NOT need to answer perfectly to start. We test with the PC camera first.
+
+
+HOW TO RUN THE TEST ON YOUR PC
+------------------------------
+1) Copy the whole “gate-monitor” folder to your PC.
+2) Windows: double-click start-on-windows.bat
+   Mac/Linux: run start-on-mac-linux.sh
+3) Chrome or Edge opens. Click “Start camera” → Allow.
+4) Follow the 4 steps on screen:
+   - mark the gate
+   - save a “closed” picture
+   - draw the walk line
+   - start watching
+5) Walk across the line yourself to see IN/OUT counts.
+6) Open the “gate” area to test the OPEN alert.
+
+
+WHAT YOU GET
+------------
+- Live count screen (IN / OUT and M, F, K)
+- On-screen alert + optional sound if gate stays open too long
+- Optional desktop notification if you allow it
+
+
+LATER (SCALING)
+---------------
+Same idea can watch your real building gate camera 24/7 on a small always-on PC.
+We only do that after this PC test feels good.
+
+
+IMPORTANT
+---------
+M/F/K are smart guesses. They can be wrong (especially kids vs short adults).
+Camera pages need internet the first time (to load free AI helpers).
