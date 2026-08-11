@@ -71,7 +71,7 @@ B) Later full dashboard: camera login + always-on mini device
 
 REPLY WITH ONE LINE
 -------------------
-- “Motion on, Save done”
-- “Motion alerts work”
-- “Motion alerts not working”
+- “IMD Human on, Save done”
+- “IMD alerts work”
+- “IMD alerts not working”
 - “Gate is Cam __”
