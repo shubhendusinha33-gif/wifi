@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gate Watch — Live</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/dash.css" />
+</head>
+<body>
+  <header class="top">
+    <div>
+      <p class="brand">Gate Watch</p>
+      <p class="sub" id="modeLine">Connecting…</p>
+    </div>
+    <button type="button" id="logout" class="btn ghost">Log out</button>
+  </header>
+
+  <div id="alertBanner" class="alert" hidden>
+    <strong>Alert:</strong> <span id="alertText"></span>
+  </div>
+
+  <main class="grid">
+    <section class="panel video-panel">
+      <img id="live" alt="Live gate camera" src="/stream.jpg" />
+    </section>
+
+    <section class="panel">
+      <div class="status-row">
+        <div>
+          <p class="label">Gate</p>
+          <p id="gate" class="status">…</p>
+        </div>
+        <div>
+          <p class="label">Open for</p>
+          <p id="openFor" class="mono">—</p>
+        </div>
+      </div>
+
+      <div class="counts">
+        <div class="box">
+          <p class="label">IN</p>
+          <p class="big" id="inTotal">0</p>
+          <p class="break">M <span id="inM">0</span> · F <span id="inF">0</span> · K <span id="inK">0</span></p>
+        </div>
+        <div class="box">
+          <p class="label">OUT</p>
+          <p class="big" id="outTotal">0</p>
+          <p class="break">M <span id="outM">0</span> · F <span id="outF">0</span> · K <span id="outK">0</span></p>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button type="button" id="reset" class="btn ghost">Reset counts</button>
+        <button type="button" id="setClosed" class="btn ghost">Learn CLOSED look</button>
+      </div>
+
+      <p class="fine">M/F/K are guesses. Keep using your CP Plus app for full video.</p>
+    </section>
+
+    <section class="panel log-panel">
+      <h2>Recent events</h2>
+      <ul id="log"></ul>
+    </section>
+  </main>
+
+  <script src="/static/dash.js"></script>
+</body>
+</html>

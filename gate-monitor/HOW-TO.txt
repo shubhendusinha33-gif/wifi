@@ -1,0 +1,72 @@
+GATE WATCH — your situation (updated)
+======================================
+
+You said:
+1) No always-on PC at the building
+2) No Telegram
+3) No camera IP / username / password
+
+Your phone app is: gCMOB (CP PLUS) — see GCMOB.txt
+
+That means the “full smart dashboard” is blocked for now.
+Here is the honest, cheap path forward.
+
+
+WHAT IS BLOCKED RIGHT NOW
+-------------------------
+To count people (M/F/K) and show a live web dashboard from far away,
+Gate Watch must READ the camera video.
+
+Right now we cannot read it because:
+- we don’t have camera login details
+- there is no small computer at the building to watch the camera 24/7
+
+The CP Plus phone app can show you video, but it will not share that
+video with our dashboard.
+
+
+WHAT YOU CAN DO THIS WEEK (cost ~ 0)
+------------------------------------
+Use gCMOB (you already have it):
+
+A) Turn on Alarm Push for the GATE camera — see GCMOB.txt
+B) Allow phone notifications for gCMOB
+C) Test by walking in front of the gate
+
+This gives you REMOTE ALERTS now.
+It will NOT give accurate M/F/K counts yet.
+
+
+TO UNLOCK THE FULL DASHBOARD LATER
+----------------------------------
+You need TWO things (both required):
+
+UNLOCK 1 — Camera / NVR login
+  See: GET-CAMERA-LOGIN.txt
+  (you can often find or reset this without the installer)
+
+UNLOCK 2 — One always-on “brain” at the building
+  See: NO-PC-OPTIONS.txt
+  (does not have to be a big PC; cheapest options listed)
+
+Alerts will go to EMAIL (not Telegram). See ALERTS.txt
+
+
+RECOMMENDED ORDER
+-----------------
+1) Today: gCMOB alarm push for gate camera (GCMOB.txt)
+2) This week: find/reset camera or NVR password (GET-CAMERA-LOGIN.txt)
+3) Then: pick the cheapest always-on device (NO-PC-OPTIONS.txt)
+4) Then: we connect Gate Watch + email alerts + remote dashboard link
+
+
+FILES
+-----
+HOW-TO.txt            = this page
+GCMOB.txt             = your phone app steps (alerts + device info)
+GET-CAMERA-LOGIN.txt  = how to get camera access without installer
+NO-PC-OPTIONS.txt     = what to use instead of a building PC
+ALERTS.txt            = email alerts (free)
+CP-PLUS.txt           = camera link format (after you have login)
+REMOTE-ACCESS.txt     = open dashboard from anywhere
+remote/               = the brain software (ready when unlocks are done)

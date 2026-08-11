@@ -1,0 +1,48 @@
+CP PLUS CAMERA LINK (simple)
+============================
+
+Your cameras talk on the building WiFi.
+Gate Watch needs a “camera link” called RTSP (like a private video address).
+
+Most CP Plus cameras (Dahua-style) use:
+
+  rtsp://USERNAME:PASSWORD@CAMERA_IP:554/cam/realmonitor?channel=1&subtype=1
+
+Notes:
+- USERNAME / PASSWORD = camera login (often set when camera was installed)
+- CAMERA_IP = camera address on WiFi, example 192.168.1.64
+- subtype=1 = smaller/faster stream (good for counting)
+- subtype=0 = bigger/sharper stream (heavier)
+- If camera is on an NVR, channel=1, channel=2, … for each camera
+
+
+HOW TO FIND CAMERA_IP (easy ways)
+---------------------------------
+A) Ask the person who installed the cameras
+B) On a PC at the building, open the camera/NVR in a browser if you already do that
+C) Check the NVR menu for camera IP list
+D) CP Plus “IP search / config” tool on a building PC (if already available)
+
+
+PUT THE LINK INTO GATE WATCH
+----------------------------
+1) Copy remote/config.example.json → remote/config.json
+2) Paste your RTSP link into "camera_url"
+3) Set a dashboard password
+4) Start the brain (see remote/START.txt)
+
+
+IF RTSP DOES NOT WORK
+---------------------
+Some older CP Plus models use a different path. Try:
+
+  rtsp://USER:PASS@IP:554/cam/realmonitor?channel=1&subtype=0
+  rtsp://USER:PASS@IP:554/VideoInput/1/mpeg4/1
+
+Tell me what happens (error text), and I’ll adjust.
+
+
+SECURITY TIP
+------------
+Use a camera user that can only VIEW (not change settings), if your
+installer can create one.

@@ -1,0 +1,31 @@
+OPEN THE DASHBOARD FROM ANYWHERE (free)
+=======================================
+
+The brain PC is inside the building WiFi.
+Your phone is outside. We need a safe bridge.
+
+EASIEST FREE BRIDGE: Cloudflare Tunnel
+--------------------------------------
+On the building PC (after Gate Watch is running locally):
+
+1) Create a free Cloudflare account
+2) Install cloudflared (one small program)
+3) Run a tunnel to local port 8787
+4) Cloudflare gives you a public https://....trycloudflare.com link
+5) Open that link on your phone browser from anywhere
+6) Log in with the dashboard password from config.json
+
+Detailed click-by-click can be done together once the local brain works.
+
+
+PHONE EXPERIENCE
+----------------
+- Dashboard website = gate status + live counts + recent events
+- Telegram = instant alerts
+- CP Plus app = full video when you want to look closely
+
+
+LATER (MORE SOLID)
+------------------
+Use a fixed Cloudflare domain name so the link never changes.
+Still free for light use.

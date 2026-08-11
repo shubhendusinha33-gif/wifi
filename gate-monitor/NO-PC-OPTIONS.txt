@@ -1,0 +1,51 @@
+NO BUILDING PC — OPTIONS (cheap → cheaper)
+==========================================
+
+You need ONE device that:
+- stays powered ON
+- stays on the same WiFi as the CP Plus cameras
+- can run Gate Watch brain
+
+It does NOT need a keyboard/mouse all day.
+
+
+OPTION A — Cheapest used mini PC / old laptop (best)
+----------------------------------------------------
+Buy/borrow a used mini PC or old laptop.
+Leave it closed/lid-closed, plugged in at the building.
+Approximate cost: low used-market price (not zero, but one-time).
+
+This is the most reliable path.
+
+
+OPTION B — Small TV stick / mini computer
+-----------------------------------------
+Any tiny Windows/Linux computer that can stay on WiFi works.
+Same idea as Option A.
+
+
+OPTION C — Your own laptop, only for testing (not 24/7)
+-------------------------------------------------------
+Bring a laptop to the building for a few hours.
+Prove camera login + demo dashboard.
+Later buy/borrow Option A for permanent use.
+
+
+OPTION D — Not possible for full AI dashboard
+---------------------------------------------
+Rely only on CP Plus app alerts (no M/F/K web dashboard).
+This is the ~$0 permanent option if you refuse any building device.
+
+
+WHY A PHONE LEFT AT THE BUILDING IS A WEAK IDEA
+------------------------------------------------
+A spare phone can stay on WiFi, but running our brain on a phone
+usually needs extra apps / technical setup, and phones sleep/die.
+Not recommended for you.
+
+
+BOTTOM LINE
+-----------
+- Want ~$0 and alerts only → use CP Plus app alerts now
+- Want dashboard + M/F/K from anywhere → need a small always-on
+  device at the building (Option A) + camera login

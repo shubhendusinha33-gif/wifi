@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gate Watch — Live Gate & People Counter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="alertBanner" class="alert-banner" hidden>
+    <strong>Gate alert:</strong> <span id="alertText">Gate has been open too long</span>
+    <button type="button" id="dismissAlert" class="btn btn-small">OK</button>
+  </div>
+
+  <header class="top">
+    <div>
+      <p class="brand">Gate Watch</p>
+      <p class="tagline">Live gate status + people in / out (M, F, K)</p>
+    </div>
+    <div class="top-actions">
+      <button type="button" id="btnHelp" class="btn btn-ghost">Help</button>
+      <button type="button" id="btnReset" class="btn btn-ghost">Start over</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="stage-panel">
+      <div class="video-wrap">
+        <video id="video" playsinline muted></video>
+        <canvas id="overlay"></canvas>
+        <div id="cameraPlaceholder" class="placeholder">
+          <p>Camera preview will appear here</p>
+          <p class="hint">Click <strong>Start camera</strong> on the right. Your PC will ask permission — choose Allow.</p>
+        </div>
+      </div>
+      <p class="stage-hint" id="stageHint">Step 1 of 4 — turn on the camera</p>
+    </section>
+
+    <aside class="side">
+      <!-- Setup wizard -->
+      <section id="wizard" class="card-block">
+        <h2 id="wizardTitle">Step 1 — Start camera</h2>
+        <p id="wizardText" class="plain">
+          This uses your <strong>PC camera</strong> for a free test.
+          Later we can connect your building gate camera the same way.
+        </p>
+
+        <div id="step1" class="step">
+          <button type="button" id="btnStartCam" class="btn btn-primary">Start camera</button>
+          <p class="fine">No app install. Works in Chrome or Edge.</p>
+        </div>
+
+        <div id="step2" class="step" hidden>
+          <p class="plain">Click two corners of the <strong>gate</strong> on the video (where it opens).</p>
+          <button type="button" id="btnClearGate" class="btn btn-ghost">Clear gate box</button>
+          <button type="button" id="btnGateNext" class="btn btn-primary" disabled>Next</button>
+        </div>
+
+        <div id="step3" class="step" hidden>
+          <p class="plain">Close the gate (or cover that area), then save a “closed” picture.</p>
+          <button type="button" id="btnSaveClosed" class="btn btn-primary">Save closed picture</button>
+        </div>
+
+        <div id="step4" class="step" hidden>
+          <p class="plain">Click once on the video to draw the <strong>walk line</strong> people must cross (in ↔ out).</p>
+          <label class="field">
+            Left side of line means:
+            <select id="leftMeans">
+              <option value="in">Coming IN</option>
+              <option value="out">Going OUT</option>
+            </select>
+          </label>
+          <button type="button" id="btnLineNext" class="btn btn-primary" disabled>Start watching</button>
+        </div>
+      </section>
+
+      <!-- Live dashboard -->
+      <section id="dashboard" class="card-block" hidden>
+        <div class="status-row">
+          <div>
+            <p class="label">Gate</p>
+            <p id="gateStatus" class="status status-unknown">Checking…</p>
+          </div>
+          <div>
+            <p class="label">Watching</p>
+            <p id="watchStatus" class="mono">ON</p>
+          </div>
+        </div>
+
+        <div class="counts">
+          <div class="count-box">
+            <p class="label">IN now (session)</p>
+            <p class="big"><span id="inTotal">0</span></p>
+            <p class="breakdown">M <span id="inM">0</span> · F <span id="inF">0</span> · K <span id="inK">0</span></p>
+          </div>
+          <div class="count-box">
+            <p class="label">OUT now (session)</p>
+            <p class="big"><span id="outTotal">0</span></p>
+            <p class="breakdown">M <span id="outM">0</span> · F <span id="outF">0</span> · K <span id="outK">0</span></p>
+          </div>
+        </div>
+
+        <label class="field">
+          Alert if gate stays open longer than (seconds)
+          <input type="number" id="openLimit" min="5" max="600" value="30" />
+        </label>
+
+        <label class="check">
+          <input type="checkbox" id="soundAlert" checked />
+          Play sound on alert
+        </label>
+
+        <div class="btn-row">
+          <button type="button" id="btnPause" class="btn btn-ghost">Pause</button>
+          <button type="button" id="btnZero" class="btn btn-ghost">Reset counts</button>
+        </div>
+
+        <p class="fine warn-note">
+          M / F / K are smart guesses from the camera. Kids and people far away can be wrong sometimes.
+        </p>
+      </section>
+
+      <section class="card-block log-block">
+        <h2>Recent events</h2>
+        <ul id="eventLog" class="log"></ul>
+      </section>
+    </aside>
+  </main>
+
+  <dialog id="helpDialog">
+    <h2>Simple help</h2>
+    <ol class="help-list">
+      <li><strong>Your building cameras</strong> usually open in a special program, or sometimes in a website. For this first test we use your <strong>PC / laptop camera</strong> so you need zero installs.</li>
+      <li>Point that camera at a door or pretend gate.</li>
+      <li>Draw a box on the gate, save a “closed” photo, draw a walk line, then watch the live counts.</li>
+      <li>You get an on-screen alert (and sound) if the gate stays open too long.</li>
+    </ol>
+    <p class="plain">Later: same screen can watch your real gate camera when we know how you view it today.</p>
+    <button type="button" id="closeHelp" class="btn btn-primary">Got it</button>
+  </dialog>
+
+  <!-- Free AI models loaded from the internet when you open the page (not an installed app). -->
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd@2.2.3/dist/coco-ssd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@vladmandic/face-api@1.7.15/dist/face-api.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

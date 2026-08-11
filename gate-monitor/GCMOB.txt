@@ -1,0 +1,77 @@
+YOUR APP: gCMOB (CP PLUS) — device “Tulip”
+==========================================
+
+Good — gCMOB is the official CP PLUS phone app.
+Keep using it for live video.
+
+
+YOUR SCREEN (Tulip alarm page)
+------------------------------
+Alarm push for Tulip is already ON. Good.
+
+Right now only “Scene Changing” is checked.
+Change it like this, then tap SAVE:
+
+
+TURN ON
+  1) Motion Detection          ← optional; IMD is better if available
+  2) Open IMD (arrow)          ← use this for the GATE channel
+       Inside IMD you may see:
+         Human / Vehicle  ← TURN ON “Human” for people at the gate
+         Vehicle          ← ON only if you also want car/bike alerts
+         Motion           ← leave OFF if Human works (more false alerts)
+  3) Later (optional better):
+       Intrusion Alarm OR Tripwire Alarm
+       (best once IMD Human works; can watch only the gate area)
+
+
+TURN OFF
+  - Scene Changing             ← turn this OFF now
+                                 (light/shadow changes = many false alerts)
+  - Video Tampering
+  - Temperature Not within Thresholds
+
+
+OPTIONAL
+  - Other Alarms → PIR / IPC Ext / IPC Off
+      If a cam says “not supported”, skip that cam/type
+  - Face Detection → leave OFF for now
+  - Disk Alarm → storage warnings only
+
+
+Period Settings 00:00-23:59 = all day (OK)
+
+
+TEST
+----
+1) Tap Save
+2) Allow phone notifications for gCMOB
+3) Walk in front of the gate camera
+4) Check if phone gets a push
+
+
+IF NO ALERT AFTER MOTION ON
+---------------------------
+Open Motion Detection / IMD submenu and make sure the
+GATE channel is selected (not only another camera).
+
+
+IF “NOT SUPPORTED” ON A CAMERA
+------------------------------
+That type (often PIR under Other Alarms) cannot push for that cam.
+Use Motion Detection / IMD / Intrusion instead (your Tulip screen has these).
+
+
+PLAN B (if push still fails)
+----------------------------
+A) At building NVR/TV: Motion Detect + Send Email
+B) Later full dashboard: camera login + always-on mini device
+   (GET-CAMERA-LOGIN.txt / NO-PC-OPTIONS.txt)
+
+
+REPLY WITH ONE LINE
+-------------------
+- “IMD Human on, Save done”
+- “IMD alerts work”
+- “IMD alerts not working”
+- “Gate is Cam __”

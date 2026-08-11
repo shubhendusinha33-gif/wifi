@@ -1,0 +1,40 @@
+EMAIL ALERTS (no Telegram)
+==========================
+
+You will get normal emails like:
+  Gate Watch: Gate looks OPEN
+  Gate Watch: ALERT gate open ~40 seconds
+  Gate Watch: Person M went IN
+
+
+EASIEST FREE SETUP (Gmail example)
+----------------------------------
+1) Use a Gmail address you can read on your phone
+2) Turn on 2-Step Verification for that Google account
+3) Create an “App password” (Google Account → Security → App passwords)
+4) Put these into remote/config.json:
+
+  "alerts_enabled": true,
+  "alert_email_to": "you@gmail.com",
+  "smtp_host": "smtp.gmail.com",
+  "smtp_port": 587,
+  "smtp_user": "you@gmail.com",
+  "smtp_password": "PASTE_APP_PASSWORD_HERE",
+  "smtp_from": "you@gmail.com"
+
+
+OTHER EMAIL PROVIDERS
+---------------------
+Same idea: host / port / username / password from your email provider.
+Common ports: 587 (TLS) or 465 (SSL).
+
+
+NO EXTRA PHONE APP REQUIRED
+---------------------------
+Your phone’s built-in Mail / Gmail app is enough.
+
+
+NOTE
+----
+Email alerts only work after the Gate Watch brain is running
+and can see the camera (see HOW-TO.txt unlocks).

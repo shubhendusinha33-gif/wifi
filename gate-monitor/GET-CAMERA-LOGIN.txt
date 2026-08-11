@@ -1,0 +1,62 @@
+GET CAMERA / NVR LOGIN (without the installer)
+==============================================
+
+You need either:
+- the NVR (recorder box) login, OR
+- the camera login
+
+Try these in order (stop when one works):
+
+
+1) LOOK FOR A STICKER
+---------------------
+On the NVR box / camera / power supply / install paperwork:
+- IP address
+- username (often: admin)
+- password (sometimes printed, sometimes set by installer)
+
+
+2) OPEN THE CP PLUS APP SETTINGS
+--------------------------------
+In the app, open the device/recorder settings.
+Some apps show the device IP or allow local network info
+when you are AT the building on the same WiFi.
+
+
+3) TRY THE NVR ON A TV/MONITOR AT THE BUILDING
+----------------------------------------------
+Many recorders have a mouse + HDMI/VGA screen.
+From that screen you can usually:
+- see camera list / IP
+- change password
+- enable email alerts / motion alerts (bonus)
+
+
+4) DEFAULT LOGINS (only if never changed)
+-----------------------------------------
+Common starting points (not always true):
+- username: admin
+- password: admin   or  admin123  or blank
+
+If wrong too many times, wait before retrying.
+
+
+5) RESET (last resort — ask building owner first)
+-------------------------------------------------
+NVR/cameras often have a small RESET hole.
+Reset can wipe settings. Only do this if you own the system
+and accept re-setup work.
+
+After reset, set a new password YOU know, then tell me:
+- NVR or camera IP
+- username
+- password
+
+
+WHAT TO SEND ME WHEN YOU FIND IT
+--------------------------------
+- “I have NVR login” or “I have camera login”
+- IP (example 192.168.1.64)
+- username
+- Do NOT post the real password in a public place; we can
+  guide you to paste it only into config.json on your device

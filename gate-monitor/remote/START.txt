@@ -1,0 +1,16 @@
+START THE BRAIN (building PC)
+=============================
+
+1) Copy config.example.json to config.json and edit it
+2) For first test keep "demo_mode": true  (no camera needed)
+3) Windows: double-click start.bat
+4) Mac/Linux: run ./start.sh
+5) On that same PC open: http://127.0.0.1:8787
+6) Password = dashboard_password from config.json
+
+When demo looks good:
+- set demo_mode to false
+- put CP Plus RTSP link in camera_url
+- restart
+
+Then follow ../REMOTE-ACCESS.txt to open it from your phone away from the building.
