@@ -27,14 +27,11 @@ video with our dashboard.
 
 WHAT YOU CAN DO THIS WEEK (cost ~ 0)
 ------------------------------------
-Use tools you ALREADY have:
+Use gCMOB (you already have it):
 
-A) In the CP Plus app, turn on:
-   - Motion alert / human detection / intrusion (names vary)
-   - Push notification on your phone
-   - Email alert if the app/NVR supports it
-
-B) Aim that alert at the GATE camera only (so you are not spammed)
+A) Turn on Alarm Push for the GATE camera — see GCMOB.txt
+B) Allow phone notifications for gCMOB
+C) Test by walking in front of the gate
 
 This gives you REMOTE ALERTS now.
 It will NOT give accurate M/F/K counts yet.
@@ -57,7 +54,7 @@ Alerts will go to EMAIL (not Telegram). See ALERTS.txt
 
 RECOMMENDED ORDER
 -----------------
-1) Today: turn on CP Plus app alerts for the gate camera
+1) Today: gCMOB alarm push for gate camera (GCMOB.txt)
 2) This week: find/reset camera or NVR password (GET-CAMERA-LOGIN.txt)
 3) Then: pick the cheapest always-on device (NO-PC-OPTIONS.txt)
 4) Then: we connect Gate Watch + email alerts + remote dashboard link
@@ -66,6 +63,7 @@ RECOMMENDED ORDER
 FILES
 -----
 HOW-TO.txt            = this page
+GCMOB.txt             = your phone app steps (alerts + device info)
 GET-CAMERA-LOGIN.txt  = how to get camera access without installer
 NO-PC-OPTIONS.txt     = what to use instead of a building PC
 ALERTS.txt            = email alerts (free)

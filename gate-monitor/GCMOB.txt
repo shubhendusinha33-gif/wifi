@@ -68,6 +68,7 @@ LATER (full Gate Watch dashboard + email counts):
 TELL ME AFTER STEP 1
 --------------------
 Reply with one line:
-- “gCMOB alerts work”
-- “gCMOB alerts not working”
-- or “I cannot find Alarm settings” (say what menus you see)
+- “PIR alerts work”
+- “PIR alerts not working”
+- “I turned on PIR, waiting to test”
+- or tell me any other alarm names you also see
