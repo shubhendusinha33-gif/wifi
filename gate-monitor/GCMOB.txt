@@ -14,18 +14,29 @@ Goal: phone buzzes when something moves at the gate.
 3) Find your recorder or gate camera in the device list
 4) Turn ON alarm subscription / push for that device
 5) Choose the GATE channel/camera only (not every camera)
-6) Prefer types like: Motion / Human / Intrusion (if shown)
-7) On your phone: allow notifications for gCMOB
+6) On your phone: allow notifications for gCMOB
    (Phone Settings → Apps → gCMOB → Notifications → Allow)
 
-Test: walk in front of the gate camera. You should get a push.
+If your alarm list shows these names:
+
+  PIR      → TURN ON for the gate camera
+             (best for people near the camera; heat/motion sensor)
+
+  IPC Ext  → turn ON only if a wired gate/door sensor is connected
+             to the camera. If you are not sure, leave OFF for now.
+
+  IPC Off  → optional ON
+             (only tells you the camera went offline — not gate open)
+
+7) Test: walk in front of the gate camera. You should get a PIR push.
 
 
 If you get NO alerts:
 - Device must be online in gCMOB (you can see live video)
 - Alarm subscription switch must be ON for that device
 - Phone notifications for gCMOB must be allowed
-- Some old recorders do not support push — then we use email from NVR later
+- PIR must be supported/enabled on that camera
+- Some cameras need PIR enabled inside camera/NVR settings too
 
 
 STEP 2 — LOOK FOR DEVICE DETAILS (helps later)
