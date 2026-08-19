@@ -1,0 +1,70 @@
+{
+  "store_id": "SAMPLE-STORE-01",
+  "store_name": "Sample Hypermarket — Floor Cam 1",
+  "video": {
+    "width": 960,
+    "height": 540,
+    "fps": 12,
+    "duration_sec": 42
+  },
+  "thresholds": {
+    "stop_seconds": 2.5,
+    "ignore_max_seconds": 1.4,
+    "queue_rush_gap_seconds": 6.0,
+    "abandon_confirm_seconds": 1.2,
+    "checkout_seconds": 1.4,
+    "empty_handed_item_threshold": 1,
+    "queue_rush_occupancy": 2,
+    "max_track_gap_frames": 8
+  },
+  "zones": [
+    {
+      "id": "ENTRANCE",
+      "label": "Entrance",
+      "kind": "flow",
+      "rect": [20, 200, 130, 340]
+    },
+    {
+      "id": "AISLE_A",
+      "label": "Aisle A — Dairy / High intent",
+      "kind": "shelf",
+      "rect": [160, 40, 360, 210]
+    },
+    {
+      "id": "AISLE_B",
+      "label": "Aisle B — Snacks / Low engagement",
+      "kind": "shelf",
+      "rect": [390, 40, 590, 210]
+    },
+    {
+      "id": "AISLE_C",
+      "label": "Aisle C — Fresh produce",
+      "kind": "shelf",
+      "rect": [620, 40, 840, 210]
+    },
+    {
+      "id": "PROMO",
+      "label": "Promo end-cap",
+      "kind": "shelf",
+      "rect": [160, 230, 360, 360]
+    },
+    {
+      "id": "QUEUE",
+      "label": "Cash-till queue",
+      "kind": "queue",
+      "rect": [390, 250, 720, 400]
+    },
+    {
+      "id": "TILL",
+      "label": "Cash till / billing",
+      "kind": "till",
+      "rect": [740, 250, 920, 400]
+    },
+    {
+      "id": "EXIT",
+      "label": "Exit",
+      "kind": "flow",
+      "rect": [820, 420, 940, 520]
+    }
+  ]
+}

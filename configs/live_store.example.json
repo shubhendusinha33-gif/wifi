@@ -1,0 +1,30 @@
+{
+  "store_id": "LIVE-STORE-CAM1",
+  "store_name": "Live camera — replace rects with this recording’s pixels",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 25,
+    "duration_sec": 600
+  },
+  "thresholds": {
+    "stop_seconds": 3.0,
+    "ignore_max_seconds": 2.5,
+    "queue_rush_gap_seconds": 90.0,
+    "abandon_confirm_seconds": 4.0,
+    "checkout_seconds": 3.0,
+    "empty_handed_item_threshold": 1,
+    "queue_rush_occupancy": 4,
+    "max_track_gap_frames": 12
+  },
+  "zones": [
+    {"id": "ENTRANCE", "label": "Entrance", "kind": "flow", "rect": [0, 400, 200, 800]},
+    {"id": "AISLE_A", "label": "Aisle A", "kind": "shelf", "rect": [220, 80, 700, 420]},
+    {"id": "AISLE_B", "label": "Aisle B", "kind": "shelf", "rect": [720, 80, 1200, 420]},
+    {"id": "AISLE_C", "label": "Aisle C", "kind": "shelf", "rect": [1220, 80, 1700, 420]},
+    {"id": "PROMO", "label": "Promo", "kind": "shelf", "rect": [220, 440, 700, 700]},
+    {"id": "QUEUE", "label": "Cash-till queue", "kind": "queue", "rect": [720, 500, 1400, 850]},
+    {"id": "TILL", "label": "Cash till", "kind": "till", "rect": [1420, 500, 1850, 850]},
+    {"id": "EXIT", "label": "Exit", "kind": "flow", "rect": [1600, 860, 1910, 1070]}
+  ]
+}
