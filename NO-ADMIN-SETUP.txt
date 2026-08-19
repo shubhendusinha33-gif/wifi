@@ -1,0 +1,140 @@
+NO ADMIN / NO INSTALLER / NO TASK SCHEDULER
+===========================================
+
+Your limits (kept):
+- no software installation (no Setup.exe, no admin MSI)
+- no Task Scheduler
+- no admin rights
+- no always-on building PC
+- recorded footage only (phone / NVR export is enough)
+- no camera IP / password needed for the SAMPLE pack
+
+This tool is a FOLDER you copy. Nothing is installed on Windows.
+You run it by double-click when you have a recording. Nothing runs at 8am
+unless you click it.
+
+
+WHAT YOU NEED ON THE DESK
+-------------------------
+1) This project folder (USB stick or Documents\wifi is fine)
+2) One recording, OR just run the built-in SAMPLE first
+3) A web browser (already on the PC) to open the management report
+
+You do NOT need:
+- Task Scheduler
+- Telegram
+- camera IP / username / password
+- a PC left on at the store
+
+
+STEP 1 — Put the folder somewhere you own
+-----------------------------------------
+Copy the whole project to one of these (no admin):
+  USB:\wifi\
+  %USERPROFILE%\Documents\wifi\
+
+Do not copy it into C:\Program Files.
+
+
+STEP 2 — Get Python WITHOUT installing (pick one)
+-------------------------------------------------
+You need a python.exe that already exists, or a ZIP you unzip.
+
+A) Already have Python (best)
+   Open Command Prompt and type:  py -3 --version
+   If you see Python 3.10+ you are done. Skip to STEP 3.
+
+B) Windows embeddable ZIP (not an installer, no admin)
+   1. On a phone/home PC with internet, download:
+      https://www.python.org/ftp/python/3.12.10/python-3.12.10-embed-amd64.zip
+   2. Unzip into:  wifi\portable-python\
+      You should see portable-python\python.exe
+   3. In that folder, open python312._pth in Notepad.
+      Add these two lines at the end (keep the others):
+        import site
+        ..
+   4. Download get-pip.py into portable-python\ from:
+      https://bootstrap.pypa.io/get-pip.py
+   5. Double-click  enable-portable-python.bat  (in this project)
+
+C) "Install for me only" Python (still no admin on most PCs)
+   python.org Windows installer → tick "Install for current user"
+   → do NOT tick "for all users". This writes only into your profile.
+
+If the office PC blocks all of A/B/C: copy footage onto USB and run the
+sample/analysis on a home laptop, or drop the file into this Cursor agent.
+Do not fight IT for admin.
+
+
+STEP 3 — First run = SAMPLE (proves the numbers)
+------------------------------------------------
+Double-click:  run-sample.bat     (Windows)
+Or in Terminal:  ./run-sample.sh  (Mac/Linux)
+
+First run may take a few minutes while packages land in:
+  wifi\.venv\
+That folder is YOURS. It is not a system install.
+
+Then the browser should open:
+  outputs\sample\report\executive_report.html
+
+Top of the page MUST say:  CERTIFIED FOR MANAGEMENT
+If it says FAILED, do not send the file to management.
+
+
+STEP 4 — Real recorded footage (still no scheduler)
+---------------------------------------------------
+From gCMOB / CP PLUS / NVR:
+  1. Export the clip (MP4) to your phone or USB
+  2. Copy it into:  footage\
+     Example: footage\floor-cam1-19aug.mp4
+  3. Double-click:  analyze-footage.bat
+
+The bat file analyzes every MP4 in footage\ and writes:
+  outputs\<filename>\executive_report.html
+
+Open that HTML and email it. That is the whole "schedule":
+when you have a file, you click. Nothing runs in the background.
+
+
+STEP 5 — Queue rush time gap (management rule)
+----------------------------------------------
+Sample reel uses 6 seconds so the short demo can show a walk-away.
+
+Live store rule: 90 seconds (already in configs\live_store.example.json).
+If operations want a different gap, change queue_rush_gap_seconds
+in that JSON with Notepad. No rebuild, no admin.
+
+
+WHAT THIS WILL NOT DO (honest)
+------------------------------
+- It will not watch the camera 24/7 (you have no always-on PC).
+- It will not auto-run at closing time (no Task Scheduler).
+- It will not log into CP PLUS by itself (no camera password).
+- Live CCTV without the sample colour marks is UNVALIDATED.
+  Send SAMPLE (certified) to management first. Live clips need a
+  zone-calibration pass before they are safe for top management.
+
+
+IF SOMETHING FAILS
+------------------
+"py is not recognized" / "python is not recognized"
+  → do STEP 2 B (embeddable ZIP)
+
+"Access denied" under Program Files
+  → move the folder to Documents or USB
+
+Report badge is red
+  → do not circulate. Re-run run-sample.bat. If still red, stop.
+
+pip / venv blocked by policy
+  → use another PC you own, or this Cursor agent with the MP4 attached.
+
+
+FILES
+-----
+NO-ADMIN-SETUP.txt           = this page
+run-sample.bat / .sh         = certified sample pack
+analyze-footage.bat / .sh    = drop MP4s in footage\ then click
+enable-portable-python.bat   = one-time unzipped Python wiring
+footage\PUT-RECORDINGS-HERE.txt

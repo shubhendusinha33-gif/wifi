@@ -1,0 +1,12 @@
+PUT STORE RECORDINGS HERE
+=========================
+
+Export MP4 from gCMOB / CP PLUS / NVR (USB or phone share).
+Copy the file into this folder.
+
+Then double-click analyze-footage.bat in the folder above.
+Do not use Task Scheduler. Click only when a new file is here.
+
+Live clips need zone sizes to match the camera (width/height/fps).
+Until that calibration is signed off, send the SAMPLE certified
+report to management, not a live UNVALIDATED pack.
