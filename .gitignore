@@ -3,5 +3,7 @@ __pycache__/
 .pytest_cache/
 outputs/
 .venv/
+portable-python/
+.venv/
 *.mp4
 !samples/**/*.mp4

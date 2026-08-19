@@ -4,7 +4,11 @@ Executive tool for recorded store-floor video. It answers, in **quantities**, wh
 
 This repository ships a **sample technique first**. The sample reel is generated with known ground truth. Analysis must match that truth **exactly** or the pack is marked `FAILED — DO NOT CIRCULATE`. Top management should only open a report that shows **CERTIFIED FOR MANAGEMENT**.
 
-## Sample technique (run this first)
+## Setup with your restrictions (no admin, no installer, no scheduler)
+
+Read **NO-ADMIN-SETUP.txt**. Short version: copy this folder to USB or Documents, double-click `run-sample.bat`. Packages stay in `.venv` inside the folder. Nothing is installed, nothing is scheduled.
+
+## Sample technique (after the folder is in place)
 
 ```bash
 python3 -m pip install -r requirements.txt
